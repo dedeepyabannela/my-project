@@ -36,7 +36,7 @@ Length of Stay is a key hospital performance metric. Longer stays tie up beds, r
 
 ## Data Model
 - **Fact table:** `FactAdmissions` (admission records, including admission type)
-- **Dimension tables:** `DimDepartment`, `DimDate`
+- **Dimension tables:** `DimDepartment`, `DimDate`, `DimDiagnosis`, `DimPatient`
 - **Measures table:** `__Measures` (Total Admissions, ALOS, High LOS Cases, Readmission Rate %, LOS Variance, ALOS 3M Moving Avg, LOS Status)
 
 ## Tools & Techniques
