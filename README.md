@@ -5,6 +5,17 @@
 ## Overview
 Length of Stay is a key hospital performance metric. Longer stays tie up beds, raise costs and reduce capacity for new patients. This project builds a multi-page Power BI report that shows where and when LOS is higher than expected, so administrators can act on it.
 
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](Executive-Overview.png)
+
+### Department-Wise LOS Analysis
+![Department Analysis](department-analysis.png)
+
+### Time-Series Trends
+![Time-Series Trends](time-series-trends.png)
+
 ## Objectives
 - Visualize LOS across departments, diagnosis, age group and time period
 - Calculate key metrics with DAX: Average LOS (ALOS), LOS Variance, High LOS Cases, Readmission Rate % and a 3-month moving average of ALOS
